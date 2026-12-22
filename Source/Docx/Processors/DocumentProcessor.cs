@@ -25,13 +25,15 @@ internal class DocumentProcessor(EngineConfig engineConfig, ILogger logger) : Pr
 
         processor.Process(mainPart.Document.Body, documentModel);
 
-        foreach (var hp in mainPart.HeaderParts)
+        foreach (HeaderPart hp in mainPart.HeaderParts)
         {
+            if (hp.Header is null) continue;
             processor.Process(hp.Header, documentModel);
         }
 
-        foreach (var fp in mainPart.FooterParts)
+        foreach (FooterPart fp in mainPart.FooterParts)
         {
+            if (fp.Footer is null) continue;
             processor.Process(fp.Footer, documentModel);
         }
     }

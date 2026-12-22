@@ -13,13 +13,13 @@ internal class CompositeElementProcessor(
     EngineConfig engineConfig,
     ILogger logger) : Processor(engineConfig, logger)
 {
-    ParagraphsProcessor _paragraphsProcessor = new(
+    private readonly ParagraphsProcessor _paragraphsProcessor = new(
             imageProcessor,
             engineConfig,
             logger
         );
 
-    TablesProcessor _tablesProcessor = new(
+    private readonly TablesProcessor _tablesProcessor = new(
             imageProcessor,
             engineConfig,
             logger
