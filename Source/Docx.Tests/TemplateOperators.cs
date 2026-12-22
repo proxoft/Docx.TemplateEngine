@@ -27,7 +27,9 @@ internal static class TemplateOperators
         using FileStream templateStream = File.Open(inputFileName, FileMode.Open, FileAccess.Read);
 
         DocumentEngine engine = new(NullLogger<DocumentEngine>.Instance);
-        var docx = engine.Run(templateStream, model, config);
+        byte[] docx = engine.Run(templateStream, model, config);
+
+        Assert.NotEmpty(docx);
 
         File.WriteAllBytes(outputFileName, docx);
 

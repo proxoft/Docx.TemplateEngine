@@ -1,7 +1,6 @@
 ﻿<Project>
     <PropertyGroup>
-        <TargetFrameworks>net8.0;net9.0;</TargetFrameworks>
-        <LangVersion>12.0</LangVersion>
+        <TargetFrameworks>net9.0;net10.0;net11.0</TargetFrameworks>
         <AssemblyName>Proxoft.TemplateEngine.$(MSBuildProjectName)</AssemblyName>
         <RootNamespace>Proxoft.TemplateEngine.$(MSBuildProjectName.Replace(" ", "_"))</RootNamespace>
         <PackageId>Proxoft.TemplateEngine.$(MSBuildProjectName)</PackageId>
@@ -24,7 +23,7 @@
         <RepositoryUrl>https://github.com/proxoft/Docx.TemplateEngine</RepositoryUrl>
         <PackageTags>Docx; Templates</PackageTags>
 
-        <Version>1.0.0</Version>
+        <Version>1.0.1</Version>
     </PropertyGroup>
 
     <ItemGroup>
